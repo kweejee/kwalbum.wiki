@@ -1,8 +1,8 @@
 h2. Ideas/Goals for version 3
 
-* use CakePHP, MySQL, and jQuery
-* use OpenId
-* use OpenStreetMap instead of Google Map
+* use a PHP framework with MySQL and jQuery
+* use OpenId for user authentication
+* use OpenStreetMap instead of/with Google Map (Open Layers?)
 
 * easier to install
 * easier to edit picture information
