@@ -1,25 +1,15 @@
-
-* use Kohana, MySQL, and jQuery
+* x use Kohana, MySQL, and jQuery
 * use OpenId for user authentication
 
-* organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
-* have friendly URLs using routing and .htaccess
-** allow something like index.php/Home/2009/6/20/ if the server does not support .htaccess rerouting
-** if first word after / is not controller then if is integer treat as date else treat as location name
-** last number is always page number
-** /admin -> /admin/index
-** /locations -> /locations/index
-** /tags -> /tags/index
-** /tags/tree -> /browse/index/tags/tree
-** /search/tree -> /browse/index/search/tree (searches include tags, persons, and description)
-** /name/Tim -> /browse/index/name/Tim
-** /dates -> /dates/index
-** /Home -> /browse/index/location/Home
-** /2009 -> /browse/index/date/2009
-** /beach/2009/6/20/ -> /browse/index/location/beach/date/2009/6/20
-** /item/500 -> /item/index/500
-** /item/500/beach/2009 -> /item/index/500/location/beach/date/2009
-** index.php?tags=test&loc=Home becomes /Home/tags/test
+* x organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
+* x have friendly URLs using routing and .htaccess
+** example.com/kwalbum(/~<id>)(/~<controller>(/~<action>(<ext>)))(/<year>(/<month>(/<day>)))(/<location>)(/tag/<tag>)(/~<page>)
+** ~1/~item/thumbnail displays the thumbnail of the file for item 1
+** ~1/~item/resize displays the resized file
+** ~1/~item/fullsize displays the fullsize original file
+** ~1/~item/view shows the item page
+** ~user/~upload shows the upload page
+** ~user/~upload/Utah shows the upload page for the location "Utah"
 
 * use Ajax to change between view and edit modes
 * use Ajax for all editing
