@@ -14,6 +14,15 @@ h2. Ideas/Goals for version 3
 * document everything
 
 * organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
+* have friendly URLs using routing and .htaccess
+** example 1. instead of index.php?date=2009-6-20&loc=Home have /2009/6/20/Home
+** example 2. index.php?id=1&date=2009&loc=Home becomes /item/1/2009/Home
+** example 3. index.php?tags=test&loc=Home becomes /Home/tags/test
+** example 4. index.php?tags=test becomes /tags/test
+** example 5. index.php?p=Locations becomes /~Locations
+** Should pages be /PageName and locations be /location/LocationName or should pages be /~PageName and locations be /LocationName?  How else could pages and locations work together?
+** Should .htaccess be required or should we allow index.php?/2009/6/20/Home if the server does not support it?
+
 * allow pictures to be imported from multiple websites that have kwalbum installed
 ** Example 1.  Two friends take pictures at a party.  Both have their own websites.  Friend 1 wants to include some of the pictures from friend 2 in their album.
 ** Example 2. Relatives each have pictures saved for their own families.  Instead of having to visit each site to see if anything is new, they agree to have a central collection of pictures and updates from all of their sites.  It would be easier to have a way to automatically import and update new pictures and changes than to manually add and edit pictures on both websites.  There could be an admin option to import all items added/updated since the last import.
