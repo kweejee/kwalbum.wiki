@@ -14,9 +14,10 @@ What can users do at different permission levels?  Each user can do everything i
 ** Add pictures
 ** Edit pictures they add
 ** Mark for deletion pictures they add
-* <b>5</b> Logged in with administrator permission
+* <b>4</b> Logged in with editor permission
 ** Edit all pictures
 ** Mark all pictures for deletion
+* <b>5</b> Logged in with administrator permission
 ** Permanently delete all pictures marked for deletion
 ** Change user permissions
 ** Delete users
