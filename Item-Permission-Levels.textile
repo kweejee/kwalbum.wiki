@@ -1,10 +1,12 @@
 Who can see items at different levels?
 
-* 0 Public
+* <b>0</b> Public
 ** All people and search engines
-* 1 Members only
+* <b>1</b> Members only
 ** All logged in people
-* 2 Private
+* <b>2</b> Private
 ** All logged in people with permission to see private items
-* 3 Admin Only
+* <b>3</b> Contributors Only
+** All logged in people with contributor permission
+* <b>5</b> Admin Only
 ** All logged in people with administrator permission
