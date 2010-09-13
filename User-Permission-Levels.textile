@@ -1,4 +1,4 @@
-What can users do at different permission levels?  Each user can do everything in the list above the level they are at.
+What can users do at different permission levels?  Each user can do everything in the list at their level and at all levels less than their level.
 
 * <b>0</b> Anonymous
 ** See public pictures
