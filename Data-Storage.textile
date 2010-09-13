@@ -10,19 +10,19 @@ What data needs to be stored?
 ** user that added the item -> user table
 ** creation timestamp
 ** update timestamp
-** permission level
+** [[permission level|Item Permission Level]]
 ** coordinates
 ** location -> location table
 ** comments -> comment table
 ** tags -> tag table
 ** people -> person table
-** original website info -> external items table if not 0?
+** original website info -> external items table if not 0
 
 * User
 ** displayed name
 ** openid
 ** last visit date
-** permission level
+** [[permission level|User Permission Levels]]
 ** favorites
 
 * Comment
