@@ -1,1 +1,26 @@
-Welcome to the kwalbum wiki!
+h2. Ideas/Goals for version 3
+
+* use CakePHP, MySQL, and jQuery
+* easier to install
+* easier to edit picture information
+** javascript, links to instructions
+* utf-8 everything to allow multiple languages
+* use CakePHP's test suite
+* document everything
+* have it work in Windows?
+
+* allow pictures to be imported from multiple websites that have kwalbum installed
+** Example 1.  Two friends take pictures at a party.  Both have their own websites.  Friend 1 wants to include some of the pictures from friend 2 in their album.
+** Example 2. Relatives each have pictures saved for their own families.  Sometimes they want other relatives are up to.  Instead of having to visit each site to see if anything is new, they agree to have a central collection of pictures and updates from all of their sites.  It would be easier to have a way to automatically import and update new pictures and changes than to manually add and edit pictures on both websites.
+** Example 3. 
+** Public pictures could be easily shared.  Private picture sharing would require a way to give permission to other sites to access the data and verify that they are the real site.
+** Should only data be copied or also the files?
+*** Keeping picture files on the remote server would allow remote scripts if the remote site was hacked.  Files would need to be stored locally once checked that they are valid for better security.
+** Should views be counted locally or shared among servers?  (local views + remote views)
+** Local and remote pictures would be visible in edit mode, but only data for local pictures could be changed.
+** If a comment is added on a server that is not the original, how should it be handled?
+** Two ways to import pictures
+*** Copy all pictures from other servers as those servers are updated.
+*** Copy only some pictures from other servers.
+**** Select single pictures?
+**** Select based on location, date range, people, tags?
