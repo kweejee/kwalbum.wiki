@@ -1,0 +1,48 @@
+What data needs to be stored?
+
+* Item
+** file type -> external file
+** file name
+** directory path
+** visible date and time
+** date and time for sorting (useful for dates like "summer of 1960" when you only want "1960" in the visible date but want it between spring and winter pictures)
+** description
+** user that added the item -> user table
+** creation timestamp
+** update timestamp
+** permission level
+** coordinates
+** location -> location table
+** comments -> comment table
+** tags -> tag table
+** people -> person table
+** original website info -> external items table if not 0?
+
+* User
+** displayed name
+** openid
+** last visit date
+** permission level
+** favorites
+
+* Comment
+** date and time
+** message (allow any markdown or links?)
+** ip address of user
+** user name
+
+* Location
+** name
+** coordinates
+
+* Tag
+** name
+
+* Person
+** name
+
+* External Item
+** original website URL
+** local item id
+** original website's item id
+** import date
