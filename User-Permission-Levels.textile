@@ -1,0 +1,24 @@
+What can users do at different permission levels?  Each user can do everything in the list above the level they are at.
+
+* Anonymous
+** See public pictures
+** Comment on pictures if public comments are allowed
+* Logged in
+** See member only pictures
+** Mark pictures as favorites
+** Comment on pictures
+* Logged in with private permission
+** See private pictures
+** See full names of people in pictures
+* Logged in with edit permission
+** Add pictures
+** Edit pictures they add
+** Mark for deletion pictures they add
+* Logged in with administrator permission
+** Edit all pictures
+** Mark all pictures for deletion
+** Delete all pictures marked for deletion
+** Change user permissions
+** Delete users
+** Add files already on the server
+** Backup and restore database tables
