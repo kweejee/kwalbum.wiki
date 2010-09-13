@@ -15,11 +15,13 @@ h2. Ideas/Goals for version 3
 
 * organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
 * have friendly URLs using routing and .htaccess
-** example 1. instead of index.php?date=2009-6-20&loc=Home have /2009/6/20/Home
-** example 2. index.php?id=1&date=2009&loc=Home becomes /item/1/2009/Home
-** example 3. index.php?tags=test&loc=Home becomes /Home/tags/test
-** example 4. index.php?tags=test becomes /tags/test
-** example 5. index.php?p=Locations becomes /~Locations
+<pre>
+index.php?date=2009-6-20&loc=Home becomes /2009/6/20/Home
+index.php?id=1&date=2009&loc=Home becomes /item/1/2009/Home
+index.php?tags=test&loc=Home becomes /Home/tags/test
+index.php?tags=test becomes /tags/test
+index.php?p=Locations becomes /~Locations
+</pre>
 ** Should pages be /PageName and locations be /location/LocationName or should pages be /~PageName and locations be /LocationName?  How else could pages and locations work together?
 ** Should .htaccess be required or should we allow index.php?/2009/6/20/Home if the server does not support it?
 
