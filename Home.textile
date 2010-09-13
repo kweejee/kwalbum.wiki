@@ -9,7 +9,7 @@ h2. Ideas/Goals for version 3
 ** javascript, links to instructions
 
 * utf-8 everything to allow multiple languages
-* use CakePHP's test suite
+* include testing in the code
 * document everything
 
 * organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
