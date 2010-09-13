@@ -1,0 +1,10 @@
+Who can see items at different levels?
+
+* Public
+** All people and search engines
+* Members only
+** All logged in people
+* Private
+** All logged in people with permission to see private items
+* Admin Only
+** All logged in people with administrator permission
