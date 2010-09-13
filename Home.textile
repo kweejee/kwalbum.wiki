@@ -1,16 +1,17 @@
 h2. Ideas/Goals for version 3
 
-* use a PHP framework with MySQL and jQuery
+* use the Kohana framework with MySQL and jQuery
 * use OpenId for user authentication
 * use OpenStreetMap instead of/with Google Map (Open Layers?)
 
-* easier to install
-* easier to edit picture information
-** javascript, links to instructions
+* make editing picture information easier
+** link to instructions about things such as how the most common locations appear first as you type
 ** use Markdown for descriptions instead of html
 
 * utf-8 everything to allow multiple languages
-* include testing in the code
+* include testing
+** "phpUnit":http://dev.kohanaphp.com/wiki/phpunit
+** "Selenium":http://seleniumhq.org/
 * document everything
 
 * organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
