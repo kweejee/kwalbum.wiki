@@ -3,7 +3,8 @@
 
 * x organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
 * x have friendly URLs using routing and .htaccess
-** example.com/kwalbum(/~<id>)(/~<controller>(/~<action>(<ext>)))(/<year>(/<month>(/<day>)))(/<location>)(/tag/<tag>)(/~<page>)
+** example.com/kwalbum(/~<id>)(/<year>(/<month>(/<day>)))(/tags/<tag>)(/people/<people>)(/<location>)(/~<controller>(/<action>(<ext>)))(/~<page>)
+** example.com/kwalbum/ shows the main index, everything else without a controller defaults to browsing thumbnails
 ** ~1/~item/thumbnail displays the thumbnail of the file for item 1
 ** ~1/~item/resize displays the resized file
 ** ~1/~item/fullsize displays the fullsize original file
