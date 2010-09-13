@@ -12,10 +12,10 @@
 ** ~user/~upload shows the upload page
 ** ~user/~upload/Utah shows the upload page for the location "Utah"
 
-* use Ajax to change between view and edit modes
-* use Ajax for all editing
+* x use Ajax to change between view and edit modes
+* x use Ajax for all editing
 * link to instructions about things such as how the most common locations appear first as you type
-* use Markdown for descriptions instead of html
+* use Markdown for descriptions instead of html?
 
 * include testing
 ** "phpUnit":http://dev.kohanaphp.com/wiki/phpunit
