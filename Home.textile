@@ -1,28 +1,36 @@
-h2. Ideas/Goals for version 3
+h2. Version 3 Requirements
 
-* use the Kohana framework with MySQL and jQuery
+* use Kohana, MySQL, and jQuery
 * use OpenId for user authentication
-* use OpenStreetMap instead of/with Google Map (Open Layers?)
-
-* make editing picture information easier
-** link to instructions about things such as how the most common locations appear first as you type
-** use Markdown for descriptions instead of html
-
-* utf-8 everything to allow multiple languages
-* include testing
-** "phpUnit":http://dev.kohanaphp.com/wiki/phpunit
-** "Selenium":http://seleniumhq.org/
-* document everything
 
 * organize pictures by physical location (coordinates), named location, date and time, people involved, and tags
 * have friendly URLs using routing and .htaccess
-** Should .htaccess be required or should we allow index.php?/2009/6/20/Home if the server does not support it?
-** Should pages be /PageName and locations be /location/LocationName or should pages be /~PageName and locations be /LocationName?  How else could pages and locations work together?  What about tags and persons' names?
-** index.php?date=2009-6-20&loc=Home becomes /2009/6/20/Home
-** index.php?id=1&date=2009&loc=Home becomes /item/1/2009/Home
+** allow something like index.php/Home/2009/6/20/ if the server does not support .htaccess rerouting
+** if first word after / is not controller then if is integer treat as date else treat as location name
+** last number is always page number
+** /admin -> /admin/index
+** /locations -> /locations/index
+** /tags -> /tags/index
+** /tags/tree -> /browse/index/tags/tree
+** /search/tree -> /browse/index/search/tree (searches include tags, persons, and description)
+** /name/Tim -> /browse/index/name/Tim
+** /dates -> /dates/index
+** /Home -> /browse/index/location/Home
+** /2009 -> /browse/index/date/2009
+** /beach/2009/6/20/ -> /browse/index/location/beach/date/2009/6/20
+** /item/500 -> /item/index/500
+** /item/500/beach/2009 -> /item/index/500/location/beach/date/2009
 ** index.php?tags=test&loc=Home becomes /Home/tags/test
-** index.php?tags=test becomes /tags/test
-** index.php?p=Locations becomes /~Locations
+
+* use Ajax to change between view and edit modes
+* use Ajax for all editing
+* link to instructions about things such as how the most common locations appear first as you type
+* use Markdown for descriptions instead of html
+
+* include testing
+** "phpUnit":http://dev.kohanaphp.com/wiki/phpunit
+** "Selenium":http://seleniumhq.org/
+
 
 * allow pictures to be imported from multiple websites that have kwalbum installed
 ** Example 1.  Two friends take pictures at a party.  Both have their own websites.  Friend 1 wants to include some of the pictures from friend 2 in their album.
