@@ -1,20 +1,20 @@
 What can users do at different permission levels?  Each user can do everything in the list above the level they are at.
 
-* Anonymous
+* <b>0</b> Anonymous
 ** See public pictures
 ** Comment on pictures if public comments are allowed
-* Logged in
+* <b>1</b> Logged in
 ** See member only pictures
 ** Mark pictures as favorites
 ** Comment on pictures
-* Logged in with private permission
+* <b>2</b> Logged in with private permission
 ** See private pictures
 ** See full names of people in pictures
-* Logged in with edit permission
+* <b>3</b> Logged in with edit permission
 ** Add pictures
 ** Edit pictures they add
 ** Mark for deletion pictures they add
-* Logged in with administrator permission
+* <b>5</b> Logged in with administrator permission
 ** Edit all pictures
 ** Mark all pictures for deletion
 ** Delete all pictures marked for deletion
