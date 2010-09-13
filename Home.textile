@@ -1,13 +1,16 @@
 h2. Ideas/Goals for version 3
 
 * use CakePHP, MySQL, and jQuery
+* use OpenId
+* use OpenStreetMap instead of Google Map
+
 * easier to install
 * easier to edit picture information
 ** javascript, links to instructions
+
 * utf-8 everything to allow multiple languages
 * use CakePHP's test suite
 * document everything
-* have it work in Windows?
 
 * allow pictures to be imported from multiple websites that have kwalbum installed
 ** Example 1.  Two friends take pictures at a party.  Both have their own websites.  Friend 1 wants to include some of the pictures from friend 2 in their album.
