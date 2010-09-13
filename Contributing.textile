@@ -1,0 +1,11 @@
+If you want to help with the project, here are a few things you might want to know and do.
+
+# Use github's fork button
+# Read the following:
+** "Dealing with newlines":http://github.com/guides/dealing-with-newlines-in-git
+** "Submitting changes from your fork":http://github.com/guides/fork-a-project-and-submit-your-modifications
+** "Using SSH keys with github":http://github.com/guides/how-to-not-have-to-type-your-password-for-every-push
+
+# The "Kohana Coding Standards":http://dev.kohanaphp.com/wiki/kohana2/CodingStyle are used since this is a module to be used with Kohana.  An exception to the standards is the use of AND, OR, TRUE, and FALSE.  These can be in lowercase or uppercase.
+# Braces are always on a new line.  See "Wikipedia's Allman Style Entry":http://en.wikipedia.org/wiki/Indent_style#Allman_style_.28bsd_in_Emacs.29
+# When you edit a file, add your name to the @author comment.
