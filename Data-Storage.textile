@@ -10,7 +10,7 @@ What data needs to be stored?
 ** user that added the item -> user table
 ** creation timestamp
 ** update timestamp
-** [[permission level|Item Permission Level]]
+** [[permission level|Item Permission Levels]]
 ** coordinates
 ** location -> location table
 ** comments -> comment table
