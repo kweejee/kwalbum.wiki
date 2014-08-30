@@ -35,15 +35,10 @@ See kwalbum3.mwb for current structure.  It can be opened using "MySQL Workbench
 * Location
 ** name
 ** coordinates
+** parent location
 
 * Tag
 ** name
 
 * Person
 ** name
-
-* External Item
-** original website URL
-** local item id
-** original website's item id
-** import date
