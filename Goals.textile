@@ -15,24 +15,3 @@
 * x use Ajax to change between view and edit modes
 * x use Ajax for all editing
 * link to instructions about things such as how the most common locations appear first as you type
-* use Markdown for descriptions instead of html?
-
-* include testing
-** "phpUnit":http://dev.kohanaphp.com/wiki/phpunit
-** "Selenium":http://seleniumhq.org/
-
-
-* allow pictures to be imported from multiple websites that have kwalbum installed
-** Example 1.  Two friends take pictures at a party.  Both have their own websites.  Friend 1 wants to include some of the pictures from friend 2 in their album.
-** Example 2. Relatives each have pictures saved for their own families.  Instead of having to visit each site to see if anything is new, they agree to have a central collection of pictures and updates from all of their sites.  It would be easier to have a way to automatically import and update new pictures and changes than to manually add and edit pictures on both websites.  There could be an admin option to import all items added/updated since the last import.
-** Example 3. You have a private server with all your pictures and a public server where you only want a few pictures from the private server.
-** Public pictures could be easily shared.  Private picture sharing would require a way to give permission to other sites to access the data and verify that they are the real site.
-** Should only data be copied or also the files?
-*** Keeping picture files on the remote server would allow remote scripts if the remote site was hacked.  Files would need to be stored locally once checked that they are valid for better security.
-** Should views be counted locally or shared among servers?  (local views + remote views)
-** Local and remote pictures would be visible in edit mode, but only data for local pictures could be changed.
-** If a comment is added on a server that is not the original, how should it be handled?
-** Three ways to import pictures.  Which to use?
-*** User on server B selects picture on server A.  Server B copies file and public data.
-*** User A on server A downloads xml file of data for public items.  Xml file is only available to users with permission to see private items.  User A sends file to user B on server B.  User B uploads xml file and lets server B copy item files from server A.  Server B adds files and xml data.
-*** User A on server A downloads zip file of public and private items and xml data.  Zip file is only available to users with permission to see private items.  User A sends to user B.  User B uploads zip file and lets server B extract item files and data.  Server B adds files and xml data.
