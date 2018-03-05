@@ -1,3 +1,0 @@
-* PHP5.3+
-* MySQL5.1+
-* "Kohana 3.3.2+":http://http://kohanaframework.org/
