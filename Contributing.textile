@@ -1,8 +1,0 @@
-If you want to help with the project, here are a few things you might want to know and do.
-
-# Use github's fork button
-# Read the following:
-** "Dealing with newlines":http://github.com/guides/dealing-with-newlines-in-git
-** "Submitting changes from your fork":http://github.com/guides/fork-a-project-and-submit-your-modifications
-** "Using SSH keys with github":http://github.com/guides/how-to-not-have-to-type-your-password-for-every-push
-# Coding standards are no longer cared about.
